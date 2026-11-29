@@ -5,6 +5,13 @@ written in Python and GTK4. It runs without root privileges, an account, or a
 background service. Its initial language is **English**; Portuguese (Brazil)
 and Spanish are available in Settings.
 
+## Download
+
+**[Download PacketLens 3.5.1 for Linux (ZIP)](https://raw.githubusercontent.com/Nuxz151/PacketLens/main/downloads/PacketLens-3.5.1-P.zip)**
+
+Extract the ZIP, open the `PacketLens` folder and run `python packetlens.py`.
+The dependencies and more detailed installation commands are below.
+
 ## Patch 3.5.1
 
 - New geometric **P** monogram as the app icon (SVG and PNG).
